@@ -828,10 +828,6 @@ The full OpenAPI JSON is included below.
 }
 </details>
 
----
-## 🙌 Author
-**Akash Jena** 
-**akashjena9208@gmail.com**
-**Backend Java Developer**
+
 
 
